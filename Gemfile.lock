@@ -41,8 +41,8 @@ GEM
       uri (>= 0.11.1)
     net-protocol (0.4.0)
       timeout
-    nio4r (2.7.5)
-    puma (7.2.1)
+    nio4r (2.8.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     rack (3.1.24)
     rb-readline (0.5.5)
